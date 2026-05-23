@@ -1,0 +1,20 @@
+locale = "zh-CN"
+label = "中文"
+direction = "ltr"
+weight = 1
+
+title = "Awaken 的博客"
+
+[params]
+  dateFormat = "2006年1月2日"
+  description = "Awaken 的个人博客 —— 记录学习与思考"
+
+[params.author]
+  name = "Awaken"
+  # image = "img/author.jpg"   # 把头像放到 assets/img/author.jpg 后取消本行注释
+  headline = "C/C++ 程序员，正在学习游戏开发"
+  bio = "在这里写一段关于你自己的介绍。"
+  links = [
+    { github = "https://github.com/your-username" },
+    { email = "mailto:you@example.com" },
+  ]
